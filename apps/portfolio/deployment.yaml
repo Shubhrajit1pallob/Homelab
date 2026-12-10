@@ -64,7 +64,7 @@ spec:
           # Pinned to the immutable tag CI publishes for each commit (sha-<full commit>), so every deploy is a
           # reviewable change here and can be rolled back. To release: take the new tag from the portfolio
           # repo's CI, update this line and APP_VERSION below, then commit.
-          image: ghcr.io/shubhrajit1pallob/portfolio_website:sha-4c2635c708030504fbafd2ce20b850f31947a063
+          image: ghcr.io/shubhrajit1pallob/portfolio_website:sha-9864a2f78690563e29eb39cfd150f54d90912cf1
           imagePullPolicy: IfNotPresent # safe because the tag is immutable
 
           ports:
@@ -115,7 +115,7 @@ spec:
                   optional: true
             # Surfaced as a label on the portfolio_app_info metric so a dashboard can tell which build serves.
             - name: APP_VERSION
-              value: "sha-4c2635c"
+              value: "sha-9864a2f"
 
           startupProbe:
             httpGet:
